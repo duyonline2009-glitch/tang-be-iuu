@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<title>Quà 8/3 ❤️</title>
+<title>8/3 ❤️</title>
 
 <style>
 
@@ -128,7 +128,7 @@ left:50%;
 @keyframes fly{
 
 0% { transform: rotate(-45deg) translateY(0); opacity: 1; }
-100% { transform: rotate(-10deg) translateY(-100vh) translateX(80px); opacity: 0; }
+100% { transform: rotate(-10deg) translateY(-100vh) translateX(30px); opacity: 0; }
 }
 
 
@@ -208,11 +208,10 @@ document.getElementById("page3").style.display="flex"
 
 document.body.style.background="#6666FF"
 
-document.getElementById("music").play()
 
 heartExplosion()
 
-setInterval(createHeart,15)
+setInterval(createHeart,50)
 
 typeText()
 
@@ -241,7 +240,7 @@ const heart=document.createElement("div")
 
 heart.className="heart"
 
-heart.style.left=Math.random()*100+"vw"
+heart.style.left=Math.random()*300+"vw"
 heart.style.bottom="0vh"
 
 const size=Math.random()*60+10
